@@ -28,11 +28,13 @@ eslint.config.mjs          lint rules for the suite; tsconfig.json for tsc --noE
 
 ## Run locally
 
-Requires Node.js 20+.
+Requires Node.js 22 (pinned in `.nvmrc`, same as CI). No environment variables
+or `.env` file are needed.
 
 ```bash
-npm install
+npm ci                       # exact versions from package-lock.json
 npm run playwright:install   # Chromium, Firefox, WebKit - first time only
+                             # (Linux: npx playwright install --with-deps)
 npm run serve                # http://127.0.0.1:8000
 npm test                     # every suite on every browser
 npm run check                # tsc --noEmit + eslint (warnings fail), as CI runs them

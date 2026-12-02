@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-21T13:37:41.052Z",
+  "generatedAt": "2026-12-02T11:51:11.489Z",
   "source": "ci",
-  "commit": "5e0760e509a715cb0e85a16257b85de4064f7ef2",
-  "commitShort": "5e0760e",
-  "runUrl": "https://github.com/mandibt/portfolio/actions/runs/35606603849",
-  "durationMs": 82053,
+  "commit": "cd0585d687b4483ffd0978306c31d0ee44ef3b02",
+  "commitShort": "cd0585d",
+  "runUrl": "https://github.com/mandibt/portfolio/actions/runs/46874891084",
+  "durationMs": 49158,
   "summary": {
     "total": 253,
     "passed": 236,
@@ -98,7 +98,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1891,
+      "durationMs": 1624,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -115,7 +115,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1678,
+      "durationMs": 1405,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -132,7 +132,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 3064,
+      "durationMs": 2053,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -149,7 +149,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1088,
+      "durationMs": 771,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -166,7 +166,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 553,
+      "durationMs": 387,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -184,7 +184,7 @@
         "@desktop"
       ],
       "status": "passed",
-      "durationMs": 474,
+      "durationMs": 346,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -201,7 +201,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 880,
+      "durationMs": 636,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -218,7 +218,7 @@
         "@print"
       ],
       "status": "passed",
-      "durationMs": 738,
+      "durationMs": 547,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -236,7 +236,7 @@
         "@print"
       ],
       "status": "passed",
-      "durationMs": 469,
+      "durationMs": 344,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -254,7 +254,7 @@
         "@print"
       ],
       "status": "passed",
-      "durationMs": 581,
+      "durationMs": 387,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -271,7 +271,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 498,
+      "durationMs": 430,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -288,7 +288,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 546,
+      "durationMs": 325,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -305,7 +305,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 664,
+      "durationMs": 440,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -322,7 +322,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 346,
+      "durationMs": 242,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -339,7 +339,7 @@
         "@perf"
       ],
       "status": "passed",
-      "durationMs": 1972,
+      "durationMs": 1836,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -356,7 +356,7 @@
         "@perf"
       ],
       "status": "passed",
-      "durationMs": 1850,
+      "durationMs": 1789,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -373,7 +373,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 673,
+      "durationMs": 531,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -390,7 +390,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 630,
+      "durationMs": 453,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -407,7 +407,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 834,
+      "durationMs": 602,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -424,7 +424,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 509,
+      "durationMs": 392,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -441,7 +441,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 576,
+      "durationMs": 405,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -458,7 +458,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 544,
+      "durationMs": 365,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -475,7 +475,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 664,
+      "durationMs": 502,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -492,7 +492,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 577,
+      "durationMs": 424,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -509,7 +509,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 606,
+      "durationMs": 427,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -526,7 +526,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 513,
+      "durationMs": 377,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -543,7 +543,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 473,
+      "durationMs": 397,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -560,7 +560,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 478,
+      "durationMs": 404,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -577,7 +577,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 512,
+      "durationMs": 379,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -594,7 +594,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 638,
+      "durationMs": 537,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -611,7 +611,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 415,
+      "durationMs": 355,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -628,7 +628,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 638,
+      "durationMs": 514,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -645,7 +645,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 465,
+      "durationMs": 430,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -662,7 +662,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 407,
+      "durationMs": 308,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -679,7 +679,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 360,
+      "durationMs": 317,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -696,7 +696,7 @@
         "@showcase"
       ],
       "status": "passed",
-      "durationMs": 5471,
+      "durationMs": 5297,
       "retries": 0,
       "error": null,
       "publishedAttachments": [
@@ -722,7 +722,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 440,
+      "durationMs": 386,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -739,7 +739,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1767,
+      "durationMs": 1712,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -756,7 +756,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 626,
+      "durationMs": 524,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -773,7 +773,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 504,
+      "durationMs": 425,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -790,7 +790,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 525,
+      "durationMs": 429,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -807,7 +807,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 545,
+      "durationMs": 434,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -824,7 +824,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 469,
+      "durationMs": 377,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -841,7 +841,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 452,
+      "durationMs": 411,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -858,7 +858,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 448,
+      "durationMs": 415,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -875,7 +875,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 563,
+      "durationMs": 537,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -892,7 +892,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 861,
+      "durationMs": 878,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -909,7 +909,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 536,
+      "durationMs": 480,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -926,7 +926,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 809,
+      "durationMs": 712,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -943,7 +943,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 623,
+      "durationMs": 483,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -960,7 +960,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 623,
+      "durationMs": 421,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -977,7 +977,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 508,
+      "durationMs": 449,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -994,7 +994,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 420,
+      "durationMs": 372,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1011,7 +1011,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 253,
+      "durationMs": 228,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1028,7 +1028,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 575,
+      "durationMs": 496,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1045,7 +1045,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 400,
+      "durationMs": 403,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1062,7 +1062,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 433,
+      "durationMs": 369,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1079,7 +1079,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 576,
+      "durationMs": 448,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1096,7 +1096,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 311,
+      "durationMs": 259,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1113,7 +1113,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 762,
+      "durationMs": 626,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1130,7 +1130,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 834,
+      "durationMs": 733,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1147,7 +1147,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 1475,
+      "durationMs": 1367,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1164,7 +1164,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 1827,
+      "durationMs": 1576,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1181,7 +1181,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 476,
+      "durationMs": 378,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1198,7 +1198,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 1010,
+      "durationMs": 824,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1215,7 +1215,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 4196,
+      "durationMs": 2998,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1232,7 +1232,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 3611,
+      "durationMs": 2875,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1249,7 +1249,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 4025,
+      "durationMs": 2820,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1266,7 +1266,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1559,
+      "durationMs": 1155,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1283,7 +1283,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 774,
+      "durationMs": 739,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1301,7 +1301,7 @@
         "@desktop"
       ],
       "status": "passed",
-      "durationMs": 726,
+      "durationMs": 688,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1318,7 +1318,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1085,
+      "durationMs": 1005,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1335,7 +1335,7 @@
         "@print"
       ],
       "status": "passed",
-      "durationMs": 907,
+      "durationMs": 777,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1353,7 +1353,7 @@
         "@print"
       ],
       "status": "skipped",
-      "durationMs": 476,
+      "durationMs": 271,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1371,7 +1371,7 @@
         "@print"
       ],
       "status": "skipped",
-      "durationMs": 446,
+      "durationMs": 345,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1388,7 +1388,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 836,
+      "durationMs": 729,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1405,7 +1405,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 852,
+      "durationMs": 880,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1422,7 +1422,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 954,
+      "durationMs": 842,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1439,7 +1439,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 660,
+      "durationMs": 715,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1456,7 +1456,7 @@
         "@perf"
       ],
       "status": "skipped",
-      "durationMs": 457,
+      "durationMs": 360,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1473,7 +1473,7 @@
         "@perf"
       ],
       "status": "skipped",
-      "durationMs": 2252,
+      "durationMs": 360,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1490,7 +1490,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 949,
+      "durationMs": 870,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1507,7 +1507,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 746,
+      "durationMs": 2475,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1524,7 +1524,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1151,
+      "durationMs": 895,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1541,7 +1541,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1149,
+      "durationMs": 2241,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1558,7 +1558,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 2473,
+      "durationMs": 803,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1575,7 +1575,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 835,
+      "durationMs": 607,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1592,7 +1592,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 770,
+      "durationMs": 956,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1609,7 +1609,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 601,
+      "durationMs": 690,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1626,7 +1626,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 704,
+      "durationMs": 673,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1643,7 +1643,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1201,
+      "durationMs": 781,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1660,7 +1660,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 798,
+      "durationMs": 737,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1677,7 +1677,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 836,
+      "durationMs": 718,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1694,7 +1694,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 761,
+      "durationMs": 744,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1711,7 +1711,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 947,
+      "durationMs": 913,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1728,7 +1728,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 782,
+      "durationMs": 754,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1745,7 +1745,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 932,
+      "durationMs": 861,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1762,7 +1762,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 805,
+      "durationMs": 682,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1779,7 +1779,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 694,
+      "durationMs": 635,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1796,7 +1796,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 3882,
+      "durationMs": 581,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1813,7 +1813,7 @@
         "@showcase"
       ],
       "status": "skipped",
-      "durationMs": 1537,
+      "durationMs": 845,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1830,7 +1830,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 665,
+      "durationMs": 748,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1847,7 +1847,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1727,
+      "durationMs": 4284,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1864,7 +1864,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 720,
+      "durationMs": 783,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1898,7 +1898,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1424,
+      "durationMs": 3020,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1915,7 +1915,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 4271,
+      "durationMs": 1098,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1932,7 +1932,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 716,
+      "durationMs": 1348,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1949,7 +1949,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 631,
+      "durationMs": 658,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1966,7 +1966,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 619,
+      "durationMs": 643,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -1983,7 +1983,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 778,
+      "durationMs": 875,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2000,7 +2000,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1503,
+      "durationMs": 1169,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2017,7 +2017,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1602,
+      "durationMs": 698,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2034,7 +2034,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1204,
+      "durationMs": 1108,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2051,7 +2051,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 946,
+      "durationMs": 795,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2068,7 +2068,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 892,
+      "durationMs": 855,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2085,7 +2085,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 844,
+      "durationMs": 933,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2102,7 +2102,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 815,
+      "durationMs": 832,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2119,7 +2119,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 499,
+      "durationMs": 385,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2136,7 +2136,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 5732,
+      "durationMs": 874,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2153,7 +2153,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 941,
+      "durationMs": 799,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2170,7 +2170,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 705,
+      "durationMs": 644,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2187,7 +2187,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 959,
+      "durationMs": 885,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2204,7 +2204,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 513,
+      "durationMs": 4848,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2221,7 +2221,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1219,
+      "durationMs": 844,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2238,7 +2238,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 5746,
+      "durationMs": 4718,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2255,7 +2255,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 8887,
+      "durationMs": 9273,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2272,7 +2272,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 5776,
+      "durationMs": 5980,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2289,7 +2289,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 3454,
+      "durationMs": 2919,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2306,7 +2306,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1324,
+      "durationMs": 1105,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2323,7 +2323,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1084,
+      "durationMs": 848,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2341,7 +2341,7 @@
         "@desktop"
       ],
       "status": "passed",
-      "durationMs": 1117,
+      "durationMs": 904,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2358,7 +2358,7 @@
         "@a11y"
       ],
       "status": "skipped",
-      "durationMs": 433,
+      "durationMs": 366,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2375,7 +2375,7 @@
         "@print"
       ],
       "status": "passed",
-      "durationMs": 1321,
+      "durationMs": 929,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2393,7 +2393,7 @@
         "@print"
       ],
       "status": "skipped",
-      "durationMs": 523,
+      "durationMs": 430,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2411,7 +2411,7 @@
         "@print"
       ],
       "status": "skipped",
-      "durationMs": 474,
+      "durationMs": 339,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2428,7 +2428,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 987,
+      "durationMs": 801,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2445,7 +2445,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 914,
+      "durationMs": 745,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2462,7 +2462,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 982,
+      "durationMs": 872,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2479,7 +2479,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 628,
+      "durationMs": 512,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2496,7 +2496,7 @@
         "@perf"
       ],
       "status": "skipped",
-      "durationMs": 440,
+      "durationMs": 389,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2513,7 +2513,7 @@
         "@perf"
       ],
       "status": "skipped",
-      "durationMs": 459,
+      "durationMs": 404,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2530,7 +2530,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1143,
+      "durationMs": 1007,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2547,7 +2547,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 991,
+      "durationMs": 866,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2564,7 +2564,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1454,
+      "durationMs": 1210,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2581,7 +2581,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 841,
+      "durationMs": 675,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2598,7 +2598,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 911,
+      "durationMs": 745,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2615,7 +2615,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 880,
+      "durationMs": 726,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2632,7 +2632,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1306,
+      "durationMs": 1033,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2649,7 +2649,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 804,
+      "durationMs": 660,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2666,7 +2666,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 914,
+      "durationMs": 713,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2683,7 +2683,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 944,
+      "durationMs": 699,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2700,7 +2700,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 923,
+      "durationMs": 762,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2717,7 +2717,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 842,
+      "durationMs": 662,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2734,7 +2734,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 827,
+      "durationMs": 715,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2751,7 +2751,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1432,
+      "durationMs": 1157,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2768,7 +2768,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 800,
+      "durationMs": 688,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2785,7 +2785,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 1192,
+      "durationMs": 844,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2802,7 +2802,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 936,
+      "durationMs": 738,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2819,7 +2819,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 692,
+      "durationMs": 738,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2836,7 +2836,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 755,
+      "durationMs": 690,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2853,7 +2853,7 @@
         "@showcase"
       ],
       "status": "skipped",
-      "durationMs": 551,
+      "durationMs": 469,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2870,7 +2870,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 896,
+      "durationMs": 827,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2887,7 +2887,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 3743,
+      "durationMs": 3066,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2904,7 +2904,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1263,
+      "durationMs": 1026,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2921,7 +2921,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 791,
+      "durationMs": 680,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2938,7 +2938,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1101,
+      "durationMs": 928,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2955,7 +2955,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1184,
+      "durationMs": 929,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2972,7 +2972,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1000,
+      "durationMs": 779,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -2989,7 +2989,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 885,
+      "durationMs": 745,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3006,7 +3006,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1007,
+      "durationMs": 708,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3023,7 +3023,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1308,
+      "durationMs": 1035,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3040,7 +3040,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1416,
+      "durationMs": 1104,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3057,7 +3057,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 979,
+      "durationMs": 987,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3074,7 +3074,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 2073,
+      "durationMs": 1336,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3091,7 +3091,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1136,
+      "durationMs": 1188,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3108,7 +3108,7 @@
         "@smoke"
       ],
       "status": "skipped",
-      "durationMs": 366,
+      "durationMs": 368,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3125,7 +3125,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 910,
+      "durationMs": 723,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3142,7 +3142,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1033,
+      "durationMs": 824,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3159,7 +3159,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 555,
+      "durationMs": 372,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3176,7 +3176,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1019,
+      "durationMs": 755,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3193,7 +3193,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1070,
+      "durationMs": 756,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3210,7 +3210,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 895,
+      "durationMs": 738,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3227,7 +3227,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1159,
+      "durationMs": 918,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3244,7 +3244,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 675,
+      "durationMs": 616,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3261,7 +3261,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1377,
+      "durationMs": 1022,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3278,7 +3278,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 1457,
+      "durationMs": 1356,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3295,7 +3295,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1805,
+      "durationMs": 1908,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3312,7 +3312,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 1644,
+      "durationMs": 1643,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3329,7 +3329,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 2499,
+      "durationMs": 2722,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3346,7 +3346,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 870,
+      "durationMs": 976,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3363,7 +3363,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 537,
+      "durationMs": 431,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3380,7 +3380,7 @@
         "@a11y"
       ],
       "status": "passed",
-      "durationMs": 662,
+      "durationMs": 543,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3397,7 +3397,7 @@
         "@print"
       ],
       "status": "passed",
-      "durationMs": 604,
+      "durationMs": 397,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3415,7 +3415,7 @@
         "@print"
       ],
       "status": "skipped",
-      "durationMs": 183,
+      "durationMs": 236,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3433,7 +3433,7 @@
         "@print"
       ],
       "status": "skipped",
-      "durationMs": 180,
+      "durationMs": 247,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3450,7 +3450,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 555,
+      "durationMs": 415,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3467,7 +3467,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 322,
+      "durationMs": 358,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3484,7 +3484,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 519,
+      "durationMs": 526,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3501,7 +3501,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 449,
+      "durationMs": 298,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3518,7 +3518,7 @@
         "@perf"
       ],
       "status": "skipped",
-      "durationMs": 178,
+      "durationMs": 194,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3535,7 +3535,7 @@
         "@perf"
       ],
       "status": "skipped",
-      "durationMs": 199,
+      "durationMs": 221,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3552,7 +3552,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 623,
+      "durationMs": 558,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3569,7 +3569,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 582,
+      "durationMs": 456,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3586,7 +3586,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 690,
+      "durationMs": 636,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3603,7 +3603,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 463,
+      "durationMs": 416,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3620,7 +3620,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 494,
+      "durationMs": 414,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3637,7 +3637,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 461,
+      "durationMs": 389,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3654,7 +3654,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 562,
+      "durationMs": 472,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3671,7 +3671,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 450,
+      "durationMs": 415,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3688,7 +3688,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 545,
+      "durationMs": 421,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3705,7 +3705,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 475,
+      "durationMs": 387,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3722,7 +3722,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 454,
+      "durationMs": 422,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3739,7 +3739,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 472,
+      "durationMs": 403,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3756,7 +3756,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 452,
+      "durationMs": 401,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3773,7 +3773,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 564,
+      "durationMs": 558,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3790,7 +3790,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 482,
+      "durationMs": 351,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3807,7 +3807,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 653,
+      "durationMs": 588,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3824,7 +3824,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 527,
+      "durationMs": 491,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3841,7 +3841,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 487,
+      "durationMs": 432,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3858,7 +3858,7 @@
         "@dashboard"
       ],
       "status": "passed",
-      "durationMs": 463,
+      "durationMs": 382,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3875,7 +3875,7 @@
         "@showcase"
       ],
       "status": "skipped",
-      "durationMs": 342,
+      "durationMs": 433,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3892,7 +3892,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 493,
+      "durationMs": 488,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3909,7 +3909,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 2381,
+      "durationMs": 2533,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3926,7 +3926,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 569,
+      "durationMs": 498,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3943,7 +3943,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 494,
+      "durationMs": 378,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3960,7 +3960,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 485,
+      "durationMs": 422,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3977,7 +3977,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 548,
+      "durationMs": 355,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -3994,7 +3994,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 491,
+      "durationMs": 347,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4011,7 +4011,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 420,
+      "durationMs": 383,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4028,7 +4028,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 482,
+      "durationMs": 395,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4045,7 +4045,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 633,
+      "durationMs": 485,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4062,7 +4062,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 861,
+      "durationMs": 814,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4079,7 +4079,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 532,
+      "durationMs": 412,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4096,7 +4096,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 817,
+      "durationMs": 722,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4113,7 +4113,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 546,
+      "durationMs": 480,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4130,7 +4130,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 630,
+      "durationMs": 485,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4147,7 +4147,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 501,
+      "durationMs": 437,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4164,7 +4164,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 412,
+      "durationMs": 358,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4181,7 +4181,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 261,
+      "durationMs": 187,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4198,7 +4198,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 550,
+      "durationMs": 516,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4215,7 +4215,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 321,
+      "durationMs": 393,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4232,7 +4232,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 350,
+      "durationMs": 292,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4249,7 +4249,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 584,
+      "durationMs": 497,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4266,7 +4266,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 446,
+      "durationMs": 270,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4283,7 +4283,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 718,
+      "durationMs": 698,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4300,7 +4300,7 @@
         "@smoke"
       ],
       "status": "passed",
-      "durationMs": 892,
+      "durationMs": 793,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4318,7 +4318,7 @@
         "@mobile"
       ],
       "status": "passed",
-      "durationMs": 563,
+      "durationMs": 466,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4336,7 +4336,7 @@
         "@mobile"
       ],
       "status": "passed",
-      "durationMs": 450,
+      "durationMs": 321,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4353,7 +4353,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 972,
+      "durationMs": 1082,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4370,7 +4370,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 1209,
+      "durationMs": 1253,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4387,7 +4387,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 452,
+      "durationMs": 359,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4404,7 +4404,7 @@
         "@visual"
       ],
       "status": "passed",
-      "durationMs": 823,
+      "durationMs": 624,
       "retries": 0,
       "error": null,
       "publishedAttachments": []
@@ -4543,8 +4543,8 @@
   "performance": [
     {
       "page": "/",
-      "lcpMs": 684,
-      "fcpMs": 684,
+      "lcpMs": 640,
+      "fcpMs": 640,
       "cls": 0,
       "transferKb": 48,
       "budget": {
@@ -4556,8 +4556,8 @@
     },
     {
       "page": "/cv.html",
-      "lcpMs": 632,
-      "fcpMs": 632,
+      "lcpMs": 592,
+      "fcpMs": 592,
       "cls": 0,
       "transferKb": 41,
       "budget": {

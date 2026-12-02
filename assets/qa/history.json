@@ -64,5 +64,16 @@
     "flaky": 0,
     "skipped": 17,
     "passRate": 100
+  },
+  {
+    "generatedAt": "2026-12-02T11:51:11.489Z",
+    "source": "ci",
+    "commitShort": "cd0585d",
+    "total": 253,
+    "passed": 236,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 17,
+    "passRate": 100
   }
 ]
